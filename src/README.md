@@ -42,9 +42,6 @@ src/
 ├── contexts/
 ├── data/
 ├── hooks/
-├── images/
-│   ├── characters/
-│   ├── libras/
 ├── pages/
 ├── services/
 ├── styles/
