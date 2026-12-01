@@ -18,8 +18,6 @@
 ---
 
 ## Projeto Gamificação de Valores: Experiência Acessível em React
-
-🔗 **Aplicação online:** https://seminarios3-noite-2026-01-grupo1.vercel.app
 Desenvolvimento de uma aplicação web interativa utilizando a biblioteca React, voltada ao ensino de valores éticos e cidadania para os alunos da Escola Tarso de Coimbra. O projeto prioriza a acessibilidade universal para a comunidade surda e com deficiência auditiva, implementando interfaces visuais intuitivas, suporte a Libras (Língua Brasileira de Sinais) e feedbacks táteis/visuais que garantem autonomia total ao usuário, independentemente do seu nível de audição.
 
 
